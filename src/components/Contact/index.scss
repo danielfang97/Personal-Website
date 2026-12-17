@@ -1,0 +1,127 @@
+.contact-form {
+    width: 100%;
+    margin-top: 20px;
+
+    ul {
+        padding: 0;
+        margin: 0;
+
+        li {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            margin-bottom: 10px;
+            overflow: hidden;
+            display: block;
+            position: relative;
+            opacity: 0;
+            animation: fadeInUp 2s 2s;
+            animation-fill-mode: forwards;
+            clear: both;
+        }
+
+        li.half {
+            width: 49%;
+            margin-left: 2%;
+            float: left;
+            clear: none;
+
+            &:first-child {
+                margin-left: 0;
+            }
+        }
+    }
+
+    input[type='text'],
+    input[type='email'] {
+        width: 100%;
+        border: 0;
+        background: #FAF9F6;
+        height: 50px;
+        font-size: 16px;
+        color: #525252;
+        padding: 0 20px;
+        box-sizing: border-box;
+
+    }
+
+    textarea {
+        width: 100%;
+        border: 0;
+        background: #FAF9F6;
+        height: 50px;
+        font-size: 16px;
+        color: #525252;
+        padding: 20px;
+        min-height: 150px;
+        box-sizing: border-box;
+    }
+
+    .flat-button {
+        color: #2AFC98;
+        background: 0 0 ;
+        font: 11px;
+        letter-spacing: 3px;
+        text-decoration: none;
+        padding: 8px 10px;
+        border: 1px solid #2AFC98;
+        float: right;
+        border-radius: 4px;
+        cursor: pointer;
+
+        &:disabled {
+            opacity: 0.6;
+            cursor: default;
+        }
+    }
+
+    .form-status {
+        clear: both;
+        margin: 16px 0 0;
+        font-size: 16px;
+        color: #2AFC98;
+        font-family: sans-serif;
+        animation: none;
+    }
+
+    .form-status-error {
+        color: #ffb4b4;
+    }
+}
+
+.group-photo {
+    width: 35%;
+    height: auto;
+    // opacity: 0;
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    bottom: 0;
+    left: auto;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    .contact-page {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-form {
+        li.half {
+            width: 100%;
+            margin-left: 0;
+            float: none;
+        }
+    }
+
+    .group-photo {
+        position: relative;
+        width: calc(100% - 14%);
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        margin: 24px 7% 0;
+    }
+}
